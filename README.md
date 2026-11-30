@@ -57,6 +57,7 @@ IFC_notes · 中法学院学习资料开源项目
 | 金融 | marseille-banque | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/marseille-banque/S6/README.md) |
 | 金融 | supply-chain | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/supply-chain/S5/README.md) |
 | 金融 | supply-chain | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/supply-chain/S6/README.md) |
+| 金融 | marketing | [课程经验 / Retours d’expérience](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/marketing/README.md) |
 | 传播 | LMC | [Semestre-a-confirmer](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/LMC/Semestre-a-confirmer/README.md) |
 | 传播 | Infocom | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/Infocom/S5/README.md) |
 | 传播 | Infocom | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/Infocom/S6/README.md) |

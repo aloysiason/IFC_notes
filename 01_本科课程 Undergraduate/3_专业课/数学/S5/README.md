@@ -1,6 +1,6 @@
 # 数学 · S5 / Mathématiques — semestre 5
 
-[返回数学目录 / Retour à Mathématiques](../README.md)
+[返回数学目录 / Retour à Mathématiques](../../README.md)
 
 Licence 3 第五学期。课程名称与代码沿用原目录；现有资料不代表该学期完整培养方案。
 

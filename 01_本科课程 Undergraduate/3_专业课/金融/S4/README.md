@@ -1,6 +1,6 @@
 # 金融 · S4 / Finance — semestre 4
 
-[返回金融目录 / Retour à Finance](../README.md)
+[返回金融目录 / Retour à Finance](../../README.md)
 
 本页汇总大二下学期现有的五门课程资料。
 

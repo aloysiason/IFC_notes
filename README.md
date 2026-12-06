@@ -1,8 +1,17 @@
 # IFC_notes · 中法学院学习资料 / Ressources d’étude
 
-面向中法学院学生的课程学习与备考资料库，按 **专业 → 方向（如有） → semestre → 课程** 浏览。现有资料主要来自大三。法语下分 LF、LEA；金融下收录 Kedge-startup、marseille-banque 两个方向。传播下分 LMC、Infocom。
+面向中法学院学生的课程学习与备考资料库，按 **01 本科 → 02 硕士 → 03 备考与经验 → 04 项目治理** 四个部分组织。
 
-Ce fonds de ressources, destiné aux étudiants de l’Institut franco-chinois, est organisé par **filière → parcours (le cas échéant) → semestre → cours**. Il concerne principalement la troisième année de licence. LF et LEA sont regroupés sous Français. En Finance, les parcours actuellement représentés sont Kedge-startup et marseille-banque. La filière Communication comprend LMC et Infocom.
+Ce fonds de ressources, destiné aux étudiants de l’Institut franco-chinois, est organisé en quatre parties : licence, master, préparation et expérience, gouvernance du projet.
+
+## 导航 / Navigation
+
+| 部分 / Partie | 内容 / Contenu |
+|---|---|
+| [01 本科课程 / Undergraduate](01_本科课程%20Undergraduate/README.md) | 公共必修（法语、数学、英语）· 公共选修 · 专业课（金融、国管、人管、法语、传播、数学） |
+| [02 硕士课程 / Graduate](02_硕士课程%20Graduate/README.md) | 数学 M1S1、M1S2 |
+| [03 备考与经验 / Development](03_备考与经验%20Development/README.md) | TCF、保研、申研、考研、学习工具 |
+| [04 项目治理 / Governance](04_项目治理%20Governance/README.md) | 贡献指南、版权政策、运营规范、资料模板、整理记录 |
 
 ## 写在前面
 
@@ -30,67 +39,15 @@ Ce fonds de ressources, destiné aux étudiants de l’Institut franco-chinois, 
 
 IFC_notes · 中法学院学习资料开源项目
 
+## 版权与使用声明 / Droits d’auteur
 
-## 学期导航 / Navigation par semestre
+非营利性学习资料共享项目，著作权归原作者或合法权利人所有；允许个人学习、研究与非商业教育用途，**禁止任何商业使用**。完整条款、下架与重上架机制见[版权政策](04_项目治理%20Governance/版权政策.md)。
 
-[专业课总览 / Cours de spécialité](%E4%B8%93%E4%B8%9A%E8%AF%BE/README.md) · [高等数学 / Mathématiques](%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/README.md) · [法语课（非法语专业） / Français pour les autres filières](%E6%B3%95%E8%AF%AD%E8%AF%BE%28%E9%9D%9E%E6%B3%95%E8%AF%AD%E4%B8%93%E4%B8%9A%29/README.md)
-
-| 专业 / Filière | 方向 / Parcours | 学期 / Semestre |
-|---|---|---|
-| 人管 | RH | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BA%BA%E7%AE%A1/S5/README.md) |
-| 人管 | RH | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BA%BA%E7%AE%A1/S6/README.md) |
-| 国管 | CAI | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E5%9B%BD%E7%AE%A1/S5/README.md) |
-| 国管 | CAI | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E5%9B%BD%E7%AE%A1/S6/README.md) |
-| 法语 | LF | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/LF/S5/README.md) |
-| 法语 | LF | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/LF/S6/README.md) |
-| 法语 | LEA | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/LEA/S5/README.md) |
-| 法语 | LEA | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/LEA/S6/README.md) |
-| 法语 | LEA | [Semestre-a-confirmer](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/LEA/Semestre-a-confirmer/README.md) |
-| 金融 | — | [S1](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/S1/README.md) |
-| 金融 | — | [S2](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/S2/README.md) |
-| 金融 | — | [S3](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/S3/README.md) |
-| 金融 | — | [S4](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/S4/README.md) |
-| 金融 | Kedge-startup | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/Kedge-startup/S5/README.md) |
-| 金融 | Kedge-startup | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/Kedge-startup/S6/README.md) |
-| 金融 | Kedge-startup | [Semestre-a-confirmer](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/Kedge-startup/Semestre-a-confirmer/README.md) |
-| 金融 | marseille-banque | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/marseille-banque/S5/README.md) |
-| 金融 | marseille-banque | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/marseille-banque/S6/README.md) |
-| 金融 | supply-chain | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/supply-chain/S5/README.md) |
-| 金融 | supply-chain | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/supply-chain/S6/README.md) |
-| 金融 | marketing | [课程经验 / Retours d’expérience](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E9%87%91%E8%9E%8D/marketing/README.md) |
-| 传播 | LMC | [Semestre-a-confirmer](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/LMC/Semestre-a-confirmer/README.md) |
-| 传播 | Infocom | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/Infocom/S5/README.md) |
-| 传播 | Infocom | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E4%BC%A0%E6%92%AD/Infocom/S6/README.md) |
-| 数学 | — | [S5](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%95%B0%E5%AD%A6/S5/README.md) |
-| 数学 | — | [S6](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%95%B0%E5%AD%A6/S6/README.md) |
-| 数学 | — | [S9（M1S1）](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%95%B0%E5%AD%A6/S9%28M1S1%29/README.md) |
-| 数学 | — | [S10（M1S2）](%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%95%B0%E5%AD%A6/S10%28M1S2%29/README.md) |
-
-公共法语 / Français pour les autres filières · [S1](%E6%B3%95%E8%AF%AD%E8%AF%BE%28%E9%9D%9E%E6%B3%95%E8%AF%AD%E4%B8%93%E4%B8%9A%29/S1/) · [S3–S4](%E6%B3%95%E8%AF%AD%E8%AF%BE%28%E9%9D%9E%E6%B3%95%E8%AF%AD%E4%B8%93%E4%B8%9A%29/S3-S4/)
-
-## 版权与使用声明 / Droits d’auteur et conditions d’utilisation
-
-本项目为非营利性学习资料共享项目。所有资料的著作权及相关权利仍归原作者或合法权利人所有。
-
-允许个人出于学习、研究及非商业教育目的免费浏览、下载和使用本项目资料。分享时须注明原始来源及作者。
-
-**未经相关权利人事先书面授权，禁止将本项目资料用于任何商业目的，包括但不限于出售、付费传播、商业培训、知识付费及嵌入商业产品或服务。** 不得擅自删除作者署名及来源信息。
-
-本项目资料的收录不代表著作权转让或商业使用授权。如涉及版权争议，请联系项目维护者。
-
-
-Ce projet est une initiative à but non lucratif dédiée au partage de ressources pédagogiques. Les droits d’auteur et les droits associés restent la propriété de leurs auteurs ou ayants droit respectifs.
-
-La consultation, le téléchargement et l’utilisation des ressources sont autorisés à des fins personnelles, éducatives et non commerciales, sous réserve de mentionner les auteurs et les sources originales.
-
-**Toute utilisation commerciale est interdite sans l’autorisation écrite préalable des titulaires des droits**, notamment la vente, la redistribution payante, les formations commerciales, les services payants et l’intégration dans des produits ou services commerciaux.
-
-La mise à disposition des documents ne constitue ni un transfert des droits d’auteur ni une autorisation d’exploitation commerciale. Pour toute question relative aux droits d’auteur, veuillez contacter les responsables du projet.
+Projet à but non lucratif ; usage personnel et éducatif autorisé, **toute utilisation commerciale est interdite**. Voir la [politique de droits d’auteur](04_项目治理%20Governance/版权政策.md).
 
 **知识可以共享，劳动应当被尊重。**
 
 *Le savoir se partage, le travail se respecte.*
-
 
 ## 致谢 / Remerciements
 

@@ -1,6 +1,6 @@
 # 传播 · Infocom · S6 / Information-communication — semestre 6
 
-[返回首页 / Accueil](../../../README.md)
+[返回首页 / Accueil](../../../../../README.md)
 
 按原 S5/S6 目录归类，并参照本次提供的上下学期课表截图核对。截图只展示特定一周，部分标题截断，不能作为完整培养方案；课程目录提供完整名称时优先沿用目录名称。
 

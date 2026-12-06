@@ -9,6 +9,10 @@ Classement d’après le tableau fourni pour le Bachelor 3 de KEDGE en 2025–20
 - [S5 — 大三上 / premier semestre de B3](S5/README.md)
 - [S6 — 大三下 / second semestre de B3](S6/README.md)
 
+部分课程（Business simulation、FLE、Ethical Finance、IRA、计量、实习报告等）的资料存放在 [Kedge-startup](../Kedge-startup/README.md) 方向下，可能为 IFC 各方向共用；各学期页的“Kedge-startup 共用资料”一节列有链接。
+
+Pour certains cours (Business simulation, FLE, Ethical Finance, IRA, économétrie, rapport de stage, etc.), des ressources se trouvent dans le parcours [Kedge-startup](../Kedge-startup/README.md) et pourraient être communes aux parcours IFC. Les liens figurent dans la section « Ressources partagées avec Kedge-startup » de chaque page semestrielle.
+
 ## 课程安排与授课语言 / Rythme des cours et langues d’enseignement
 
 以下课时为同学提供的估计，具体以当期课表为准。

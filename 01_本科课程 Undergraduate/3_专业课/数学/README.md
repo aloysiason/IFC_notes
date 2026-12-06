@@ -1,24 +1,20 @@
 # 数学 / Mathématiques
 
-[返回项目首页 / Accueil du projet](../README.md)
+[返回项目首页 / Accueil du projet](../../../README.md)
 
-本目录按 semestre 和课程代码整理数学课程资料。S5、S6 为 Licence 3；S9（M1S1）、S10（M1S2）为 Master 1。课程内部保留原有的课程讲义、TD、TP、历年题、代码与数据层级，以避免破坏文件之间的相对路径。
+本目录按 semestre 和课程代码整理本科数学课程资料。S5、S6 为 Licence 3；硕士阶段的 M1S1、M1S2 见[硕士课程](../../../02_%E7%A1%95%E5%A3%AB%E8%AF%BE%E7%A8%8B%20Graduate/%E6%95%B0%E5%AD%A6/README.md)。课程内部保留原有的课程讲义、TD、TP、历年题、代码与数据层级，以避免破坏文件之间的相对路径。
 
-Ce dossier rassemble les ressources de mathématiques par semestre et code d’UE. S5 et S6 correspondent à la L3 ; S9 (M1S1) et S10 (M1S2) au M1. Les sous-dossiers d’origine — cours, TD, TP, annales, code et données — sont conservés afin de préserver les chemins relatifs.
+Ce dossier rassemble les cours de mathématiques de licence (S5, S6). Les semestres M1 figurent dans la section Master. Les sous-dossiers d’origine — cours, TD, TP, annales, code et données — sont conservés afin de préserver les chemins relatifs.
 
 ## 学期导航 / Navigation par semestre
 
 | 阶段 / Niveau | 学期 / Semestre | 课程数 / UE |
 |---|---|---:|
-| Licence 1 | [S1 · 公共法语 / Français](../../%E6%B3%95%E8%AF%AD%E8%AF%BE%28%E9%9D%9E%E6%B3%95%E8%AF%AD%E4%B8%93%E4%B8%9A%29/S1/) | — |
+| Licence 1 | [S1 · 公共法语 / Français](../../1_%E5%85%AC%E5%85%B1%E5%BF%85%E4%BF%AE/%E6%B3%95%E8%AF%AD/S1) | — |
 | Licence 3 | [S5](S5/README.md) | 4 |
 | Licence 3 | [S6](S6/README.md) | 6（含 3 门选修 / dont 3 options）|
-| Master 1 | [S9（M1S1）](S9%28M1S1%29/README.md) | 5 |
-| Master 1 | [S10（M1S2）](S10%28M1S2%29/README.md) | 4 |
-
-`搞事必备` 为课程外资料，未被归入任何课程或学期。
-
-`搞事必备` contient des documents hors cursus et n’est rattaché à aucun cours ni semestre.
+| Master 1 | [M1S1（原 S9）](../../../02_%E7%A1%95%E5%A3%AB%E8%AF%BE%E7%A8%8B%20Graduate/%E6%95%B0%E5%AD%A6/M1S1/README.md) | 5 |
+| Master 1 | [M1S2（原 S10）](../../../02_%E7%A1%95%E5%A3%AB%E8%AF%BE%E7%A8%8B%20Graduate/%E6%95%B0%E5%AD%A6/M1S2/README.md) | 4 |
 
 ## 维护说明 / Mise à jour
 

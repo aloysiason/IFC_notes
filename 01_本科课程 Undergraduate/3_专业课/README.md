@@ -1,6 +1,6 @@
 # 专业课 / Cours de spécialité
 
-[返回项目首页 / Accueil du projet](../README.md)
+[返回项目首页 / Accueil du projet](../../README.md)
 
 按专业、学期或方向查阅课程资料。公共法语和高等数学另有入口。
 
@@ -14,4 +14,4 @@ Les ressources sont classées par filière, semestre ou parcours. Les cours comm
 - [数学 / Mathématiques](%E6%95%B0%E5%AD%A6/README.md)
 - [金融 / Finance](%E9%87%91%E8%9E%8D/README.md)
 
-公共课 / Cours communs · [非法语专业法语课 / Français pour les autres filières](../%E6%B3%95%E8%AF%AD%E8%AF%BE%28%E9%9D%9E%E6%B3%95%E8%AF%AD%E4%B8%93%E4%B8%9A%29/README.md) · [高等数学 / Mathématiques](../%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/README.md)
+公共课 / Cours communs · [法语 / Français](../1_公共必修/法语/README.md) · [数学 / Mathématiques](../1_公共必修/数学/README.md)

@@ -1,6 +1,6 @@
 # 金融 · S3 / Finance — semestre 3
 
-[返回金融目录 / Retour à Finance](../README.md)
+[返回金融目录 / Retour à Finance](../../README.md)
 
 本页汇总大二上学期现有的六门课程资料。
 
@@ -10,7 +10,7 @@ Cette page recense les ressources disponibles pour six cours du premier semestre
 
 | 课程 / Cours | 资料 / Ressources |
 |---|---|
-| 概率统计 / Probabilités et statistique | [2018 年试卷](%E6%A6%82%E7%8E%87%E8%AE%BA/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1C-2018.pdf) · [2019 年试卷](%E6%A6%82%E7%8E%87%E8%AE%BA/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1C-2019.pdf) · [2024 年期末题目整理](%E6%A6%82%E7%8E%87%E8%AE%BA/2024%E5%A4%A7%E4%BA%8C%E4%B8%8A%20%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E6%9C%9F%E6%9C%AB.docx) |
+| 概率统计 / Probabilités et statistique | 资料已归入公共必修：[概率论与数理统计](../../../1_%E5%85%AC%E5%85%B1%E5%BF%85%E4%BF%AE/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1/) / voir les cours communs |
 | 欧洲文化 / Culture européenne | [课件与复习笔记 / Supports et notes de révision](%E6%AC%A7%E6%B4%B2%E6%96%87%E5%8C%96/) |
 | 组织行为学 / Comportement organisationnel | [课程介绍、管理与创新课件 / Introduction, management et innovation](%E7%BB%84%E7%BB%87%E8%A1%8C%E4%B8%BA%E5%AD%A6%E8%B5%84%E6%96%99/) |
 | 经济分析 / Analyse économique | [专题复习：生产、库存、供应链和博弈论等 / Fiches thématiques](%E7%BB%8F%E6%B5%8E%E5%88%86%E6%9E%90%E8%B5%84%E6%96%99/) |

@@ -1,6 +1,6 @@
 # 金融 · S2 / Finance — semestre 2
 
-[返回金融目录 / Retour à Finance](../README.md)
+[返回金融目录 / Retour à Finance](../../README.md)
 
 本页收录大一下学期的财政学资料。
 

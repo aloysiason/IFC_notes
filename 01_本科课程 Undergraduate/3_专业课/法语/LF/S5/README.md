@@ -2,7 +2,7 @@
 
 Français — LF
 
-[返回首页 / Accueil](../../../README.md)
+[返回首页 / Accueil](../../../../README.md)
 
 本页登记现有资料，不代表完整培养方案。课程名称沿用原标题或课表名称；中文译名不作为官方名称。
 
@@ -14,7 +14,7 @@ Cette page recense les ressources disponibles, sans constituer une maquette comp
 |---|---:|
 | [Linquistique diacronique 25-26](Linquistique%20diacronique%2025-26) | 29 |
 | [Méthodes en linguistique 25-26](M%C3%A9thodes%20en%20linguistique%2025-26/) | 1 |
-| [Représentation des connaissances pour les SHS ](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/) | 6 |
+| [Représentation des connaissances pour les SHS ](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/) | 6 |
 | [Sémantique générale 25-26](S%C3%A9mantique%20g%C3%A9n%C3%A9rale%2025-26/) | 2 |
 | [Signification et théories linguistiques](Signification%20et%20th%C3%A9ories%20linguistiques/) | 19 |
 
@@ -58,12 +58,12 @@ Cette page recense les ressources disponibles, sans constituer une maquette comp
 
 ### Représentation des connaissances pour les SHS 
 
-- [SHS P1最终复习版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/SHS%20P1%E6%9C%80%E7%BB%88%E5%A4%8D%E4%B9%A0%E7%89%88.docx)
-- [SHS P2 提纲 .docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/SHS%20P2%20%E6%8F%90%E7%BA%B2%20.docx)
-- [SHS P2最终复习版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/SHS%20P2%E6%9C%80%E7%BB%88%E5%A4%8D%E4%B9%A0%E7%89%88.docx)
-- [SHS TD 复习.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/SHS%20TD%20%E5%A4%8D%E4%B9%A0.docx)
-- [SHS考点背诵终极版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/SHS%E8%80%83%E7%82%B9%E8%83%8C%E8%AF%B5%E7%BB%88%E6%9E%81%E7%89%88.docx)
-- [shs期末复习知识点.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS%20/shs%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9.docx)
+- [SHS P1最终复习版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/SHS%20P1%E6%9C%80%E7%BB%88%E5%A4%8D%E4%B9%A0%E7%89%88.docx)
+- [SHS P2 提纲 .docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/SHS%20P2%20%E6%8F%90%E7%BA%B2%20.docx)
+- [SHS P2最终复习版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/SHS%20P2%E6%9C%80%E7%BB%88%E5%A4%8D%E4%B9%A0%E7%89%88.docx)
+- [SHS TD 复习.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/SHS%20TD%20%E5%A4%8D%E4%B9%A0.docx)
+- [SHS考点背诵终极版.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/SHS%E8%80%83%E7%82%B9%E8%83%8C%E8%AF%B5%E7%BB%88%E6%9E%81%E7%89%88.docx)
+- [shs期末复习知识点.docx](Repr%C3%A9sentation%20des%20connaissances%20pour%20les%20SHS/shs%E6%9C%9F%E6%9C%AB%E5%A4%8D%E4%B9%A0%E7%9F%A5%E8%AF%86%E7%82%B9.docx)
 
 ### Sémantique générale 25-26
 
@@ -96,7 +96,7 @@ Cette page recense les ressources disponibles, sans constituer une maquette comp
 
 - 原目录明确 S5/S6 / Semestre indiqué dans le dossier source。
 
-原路径、来源目录标签和内容校验值见[文件迁移清单 / Table de correspondance](../../../../_%E6%95%B4%E7%90%86%E8%AE%B0%E5%BD%95/%E6%96%87%E4%BB%B6%E8%BF%81%E7%A7%BB%E6%B8%85%E5%8D%95.csv)。
+原路径、来源目录标签和内容校验值见[文件迁移清单 / Table de correspondance](../../../../../04_%E9%A1%B9%E7%9B%AE%E6%B2%BB%E7%90%86%20Governance/%E6%95%B4%E7%90%86%E8%AE%B0%E5%BD%95/%E6%96%87%E4%BB%B6%E8%BF%81%E7%A7%BB%E6%B8%85%E5%8D%95.csv)。
 
 Les chemins d’origine, les étiquettes de provenance et les empreintes des fichiers sont conservés dans cette table.
 

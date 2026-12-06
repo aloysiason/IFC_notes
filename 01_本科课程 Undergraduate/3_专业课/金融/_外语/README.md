@@ -1,6 +1,6 @@
 # 外语 / Langues — FLE KB3
 
-[返回金融 / Retour à Finance](../README.md)
+[返回金融 / Retour à Finance](../../README.md)
 
 大三各方向都修 FLE（French as a Foreign Language）KB3，按校区有两个课程代码。资料集中在这里，不按方向重复存放。
 

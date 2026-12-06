@@ -1,10 +1,10 @@
-# 法语课（非法语专业） / Français pour les autres filières
+# 法语（非法语专业） / Français pour les autres filières
 
-[返回项目首页 / Accueil du projet](../README.md)
+[返回公共必修 / Retour](../README.md)
 
-本目录汇总非法语专业的公共法语资料。法语专业的课程见[专业课目录](../%E4%B8%93%E4%B8%9A%E8%AF%BE/README.md)。
+本目录汇总非法语专业的公共法语资料。法语专业的课程见[专业课 · 法语](../../3_%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/README.md)。
 
-Ce dossier rassemble les ressources de français destinées aux autres filières. Les cours de la filière Français figurent dans l’[index des cours de spécialité](../%E4%B8%93%E4%B8%9A%E8%AF%BE/README.md).
+Ce dossier rassemble les ressources de français destinées aux autres filières. Les cours de la filière Français figurent dans l’[index des cours de spécialité](../../3_%E4%B8%93%E4%B8%9A%E8%AF%BE/%E6%B3%95%E8%AF%AD/README.md).
 
 | 学期 / Semestre | 资料 / Ressources |
 |---|---|

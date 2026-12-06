@@ -1,6 +1,6 @@
 # 传播 · Infocom
 
-[返回首页 / Accueil](../../README.md)
+[返回首页 / Accueil](../../../../README.md)
 
 按方向、学期查阅；资料状态见各学期 README。
 

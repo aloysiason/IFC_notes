@@ -1,6 +1,6 @@
 # 数学 · S6 / Mathématiques — semestre 6
 
-[返回数学目录 / Retour à Mathématiques](../README.md)
+[返回数学目录 / Retour à Mathématiques](../../README.md)
 
 Licence 3 第六学期。目录中的“必修课／选修课”是原有课程性质标签，保留以区分课程；并不表示所有选修都必须修读。
 

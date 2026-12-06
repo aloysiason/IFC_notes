@@ -1,15 +1,19 @@
 # 金融 · marseille-banque / Finance — Banque
 
-[返回首页 / Accueil](../../README.md)
+[返回金融 / Retour à Finance](../README.md) · [返回项目首页 / Accueil](../../../../README.md)
 
-按方向、学期查阅；资料状态见各学期 README。
+马赛校区的银行方向（课表代码前缀 `MRS`）。
 
-Consulter les ressources par parcours et semestre ; leur état est indiqué dans chaque README semestriel.
+Parcours banque du campus de Marseille (préfixe `MRS` dans les codes).
 
 - [S5](S5/README.md)
 - [S6](S6/README.md)
-- [课程表 / Tableaux des enseignements](%E9%A1%B9%E7%9B%AE%E9%80%9A%E7%94%A8%E8%B5%84%E6%96%99)
+- [课程表 / Tableaux des enseignements](课表/)
 
-本方向为 **banque**；此前目录名中的 `management` 是误标，已更正。课程表文件仍保留原始图像名称。新收录的银行课程笔记已按 S5、S6 与课表课程名归档。
+本方向独有的课程是 FIN_0005–0008。Business simulation、Strategy and business Diagnostic、实习报告、S6 的五门课以及 IRA 与 supply-chain、marketing 代码相同，统一放在[大三共用课程](../_共用课程/README.md)；FLE 见[外语](../_外语/README.md)。
 
-Ce parcours est **banque**. L’ancien libellé `management` était erroné et a été corrigé. Les images du tableau conservent leur nom d’origine. Les nouvelles notes de banque sont classées en S5 et S6 selon les intitulés du tableau.
+Les cours FIN_0005–0008 sont propres à ce parcours. Les cours partagés figurent dans [_共用课程](../_共用课程/README.md) ; le FLE dans [_外语](../_外语/README.md).
+
+此前目录名中的 `management` 是误标，已更正为 `marseille-banque`；课表图片仍保留原始文件名。
+
+L’ancien libellé `management` était erroné et a été corrigé ; les images du tableau conservent leur nom d’origine.

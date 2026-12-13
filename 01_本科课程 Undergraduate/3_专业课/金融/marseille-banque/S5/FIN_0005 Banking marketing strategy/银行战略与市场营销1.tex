@@ -1,0 +1,975 @@
+% !TEX program = xelatex
+\documentclass{beamer}
+
+\usepackage[UTF8,fontset=none]{ctex}
+\usepackage{amsmath,amssymb}
+
+\usetheme[hideallsubsections]{Goettingen}
+\usefonttheme{serif}
+
+\setmainfont{Times New Roman}
+\setsansfont{Times New Roman}
+\setmonofont{Times New Roman}
+\setCJKmainfont{KaiTi}[AutoFakeBold=true,AutoFakeSlant=true]
+\setCJKsansfont{KaiTi}[AutoFakeBold=true,AutoFakeSlant=true]
+\setCJKmonofont{KaiTi}[AutoFakeBold=true,AutoFakeSlant=true]
+
+% 选择题：\yes 为正确选项，\no 为错误选项
+\newcommand{\yes}[1]{\par\noindent\makebox[1.5em][l]{$\checkmark$}\textbf{#1}}
+\newcommand{\no}[1]{\par\noindent\makebox[1.5em][l]{$\square$}#1}
+
+\title[银行营销]{银行战略与市场营销}
+\subtitle{Stratégie et marketing bancaire · Kedge Bachelor 3A}
+\author{}
+\date{}
+
+\begin{document}
+
+\begin{frame}
+  \titlepage
+\end{frame}
+
+\begin{frame}{目录}
+  \tableofcontents[hideallsubsections]
+\end{frame}
+
+\begin{frame}{考试形式（2022--2023 真题）}
+  \begin{itemize}
+    \item 总时长 3 小时，开卷不允许，只准用 Casio FX92 计算器
+    \item \textbf{选择题}：20 道单选（QCU），每题 0.5 分，共 10 分，30 分钟；答错不扣分
+    \item \textbf{论述题}：3 道，共 10 分，2 小时 30 分钟
+    \item 论述题题库来自各讲末尾的「Exemples de questions rédactionnelles」
+  \end{itemize}
+  \medskip
+  {\footnotesize 本讲义每讲分三块：考点 · 选择题与答案 · 论述题与答案。
+  $\checkmark$ 加粗为正确选项，$\square$ 为错误选项。}
+\end{frame}
+
+%======================================================================
+\section{J1 市场与竞争}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{盈利指标}
+  \begin{itemize}
+    \item \textbf{PNB}（produit net bancaire，银行净收入）$=$ 手续费（commissions）$+$ 利差（marges d'intermédiation）
+    \item \textbf{ROA} $=$ 净利润（résultat net）/ 总资产（total actifs）
+    \item \textbf{ROE} $=$ 净利润 / 股东权益（capitaux propres）
+    \item \textbf{Coefficient d'exploitation}（成本收入比）$=$ 运营费用（frais généraux）/ PNB
+    \item \textbf{Stress test}：在恶化条件下（sous conditions dégradées）评估资产负债表中资产价值的程序
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{银行业竞争格局}
+  \textbf{竞争者}（La concurrence bancaire se compose de）：
+  本国银行、国际银行、新型银行（néobanques）、非银行参与者、影子银行（shadow banking）、
+  去中介化（désintermédiation）、金融科技与聚合平台（FinTech et agrégateurs）
+
+  \medskip
+  \textbf{进入壁垒}（barrières à l'entrée）：
+  法规、规模经济、投资、客户转换惯性（inertie de changement des clients）、形象
+
+  \medskip
+  \textbf{波特五力}：客户、供应商、新进入者、现有竞争者、替代品
+  （法规不在五力之内；课件另加「+1」政府 État）
+\end{frame}
+
+\begin{frame}{法国银行业的几个事实}
+  \begin{itemize}
+    \item 法国综合银行三大支柱：零售银行（banque de détail）、资产管理（gestion d'actifs）、融资与投资银行（BFI）
+    \item BFI 的业务：咨询、中介、执行、资本市场（haut de bilan）；不含消费信贷
+    \item 美国银行比法国银行更赚钱，是因为收取更多\textbf{手续费}
+    \item 2022/2023 年利率上升：银行支付的\textbf{利息支出}增加
+    \item 目前盈利的网上银行只有两家：\textbf{BoursoBank 和 Fortuneo}
+    \item 新型银行：手机操作、服务多免费、体验流畅；\textbf{不提供电话顾问}
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{FinTech 的三类策略}
+  \begin{description}
+    \item[聚合平台 agrégateurs] 想成为客户的\textbf{主要入口}（principal point d'entrée）
+    \item[创新者 innovateurs] 攻击银行价值链的\textbf{某些环节}
+    \item[颠覆者 disrupteurs] 在某些产品上\textbf{取代}银行
+  \end{description}
+  \medskip
+  \begin{itemize}
+    \item \textbf{RegTech}：用创新技术管理监管事务（Reg $=$ réglementation）；FinTech 不是
+    \item \textbf{Shadow banking}：不受新监管约束的信贷去中介化体系
+  \end{itemize}
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题 (1/3)}
+  \small
+  \textbf{Quels éléments ne font pas partie des 5 forces de Porter ?}
+  
+    \no{Clients} \no{Fournisseurs} \no{Nouveaux entrants} \no{Concurrents} \no{Substitution}
+    \yes{Réglementation}
+  
+
+  \textbf{Pourquoi les banques US sont-elles plus rentables que les banques françaises ?}
+  
+    \yes{Parce qu'elles facturent plus de commissions}
+    \no{Parce qu'elles font plus de crédits}
+    \no{Parce qu'elles sont des banques universelles}
+    \no{Parce qu'elles ont un coût du risque plus faible}
+  
+\end{frame}
+
+\begin{frame}{选择题 (2/3)}
+  \small
+  \textbf{Sur quels piliers reposent les banques universelles françaises ?}
+  
+    \no{La banque du retail (pro. et part.) et le corporate}
+    \no{Les agences, le middle et le back office}
+    \yes{La banque de détail, la gestion d'actifs et la BFI}
+  
+
+  \textbf{Les BFI exercent des activités de :}
+  
+    \yes{Conseil} \yes{Intermédiation} \yes{Exécution} \yes{Haut de bilan}
+    \no{Crédit à la consommation}
+  
+
+  \textbf{Impact de la remontée des taux en 2022/2023 :}
+  
+    \yes{Une augmentation des charges d'intérêts payées par les banques}
+    \no{Une hausse de leur rentabilité}
+    \no{Une progression dans la production des prêts}
+  
+\end{frame}
+
+\begin{frame}{选择题 (3/3)}
+  \small
+  \textbf{Les 2 seules banques en ligne rentables :}
+  
+    \no{BoursoBank et BForBank} \yes{BoursoBank et Fortuneo}
+    \no{BoursoBank et Hello bank} \no{Fortuneo et Mona banq}
+  
+
+  \textbf{Trouvez l'intrus dans la définition d'une néo-banque :}
+  
+    \no{Une banque à partir de son smartphone}
+    \no{Des services souvent gratuits}
+    \no{Une expérience utilisateur fluide}
+    \yes{Une banque qui propose des téléconseillers}
+  
+
+  \textbf{Réponse fausse sur les stratégies des FinTechs :}
+  
+    \yes{Les innovateurs cherchent à devenir le principal point d'entrée des clients}
+  
+  （应是聚合平台想成为主要入口）
+
+  \textbf{判断}：FinTech 专门管理监管事务 — \textbf{Faux}；RegTech — \textbf{Vrai}；
+  shadow banking 不受新监管约束 — \textbf{Vrai}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Quels ont été les impacts de la crise sanitaire sur les banques ?}
+  \small
+  \begin{enumerate}
+    \item 对经济活动是负面冲击（2020 年法国 GDP 下降约 8\%），但对银行的影响相对温和
+    \item 2020 年夏季个人融资规模回升，帮助银行恢复
+    \item 收入温和下降，波及大多数业务线；风险成本（coût du risque）上升
+    \item 对偿付能力比率（ratios de solvabilité）影响有限
+    \item 寿险出现资金流出（décollecte），但没有发生信任危机
+    \item 加速了数字工具的使用，银行更好地适应了局面
+  \end{enumerate}
+  {\footnotesize 2022--2023 真题论述题 3（4 分）}
+\end{frame}
+
+\begin{frame}{Quel est le déroulement de la crise des subprimes ?}
+  \small
+  \begin{enumerate}
+    \item 2007 年始于美国：银行向还款能力不足的人发放高利率房贷（prêts subprimes）
+    \item 这些贷款被打包成复杂金融产品（MBS），卖给其他银行和投资者
+    \item 房价下跌 $\Rightarrow$ 大量违约 $\Rightarrow$ 持有这些产品的银行巨亏
+    \item 银行间信任丧失，信贷冻结（blocage du crédit）
+    \item 2008 年危机加剧，雷曼兄弟破产；影响波及全球金融市场和经济，各国政府出资救助
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Comment a évolué récemment la concurrence bancaire ?}
+  \small
+  \begin{enumerate}
+    \item \textbf{银行与保险竞争加剧}：互相进入对方业务（bancassurance / assurbanque）
+    \item \textbf{传统竞争加剧}：合作社、互助社与股份制银行正面竞争；专业机构
+      （COFIDIS、SOFINCO、Banque Accor）；邮政银行（Banque Postale）加强
+    \item \textbf{网上银行与新型银行}：BforBank、Fortuneo、Revolut；freemium 模式，
+      但获客成本高、盈利难
+    \item \textbf{外国银行巩固地位}：HSBC、Barclays、ING；80 多家凭欧盟护照在法设点
+    \item \textbf{在线比价平台}（Meilleurstaux、Assurland）压低利润
+    \item \textbf{FinTech}（众筹 crowdfunding、众贷 crowdlending）、\textbf{GAFAM}、影子银行
+  \end{enumerate}
+  结论：竞争日益多元，传统银行必须适应新进入者的持续创新。
+\end{frame}
+
+\begin{frame}{Quelles sont les spécificités du marché bancaire français ?}
+  \small
+  \begin{enumerate}
+    \item \textbf{综合银行模式}主导：BFI $+$ 零售银行 $+$ 资产管理；危机后因高风险与传统业务混合受到质疑
+    \item 监管可能推动\textbf{业务拆分}（scissions des portefeuilles）
+    \item 从综合战略转向\textbf{多专业化}：退出部分 BFI 业务；按产品发展（消费信贷、租赁、房地产子公司）；
+      瞄准 mass affluent / 财富客户；国际化
+    \item 多专业化的管理：业务子公司化（filialisation）；多品牌或单一品牌
+    \item ATM 数量减少（2019 年关闭 2100 多台），现金使用下降
+    \item 巴塞尔 III 下资本充足率处于历史高位；在欧洲偿付能力和盈利指标都较好
+    \item 房贷多为\textbf{固定利率}、以担保（caution）为保障，贷款留在资产负债表上
+  \end{enumerate}
+\end{frame}
+
+%======================================================================
+\section{J2 战略分析}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{战略的定义与理论家}
+  \small
+  \begin{itemize}
+    \item 企业战略概念：\textbf{20 世纪 50 年代，哈佛商学院}
+    \item \textbf{企业战略}：领导者选择业务范围（业务组合与地域布局），并分配资源（财务、人力、技术、商业），
+      使企业做出长期承诺（3--10 年，视行业而定）
+    \item \textbf{政策 / 战略 / 战术}：企业政策（politique）是领导者自由意志的表达，决定总体目标与战略；
+      政策指导战略的制定和战术的部署
+  \end{itemize}
+  \begin{description}
+    \item[60 年代 Igor Ansoff] 战略规划
+    \item[70 年代 Henry Mintzberg] 组织与决策过程
+    \item[90 年代 Michael Porter] 竞争优势
+    \item[2000 年代 Gary Hamel] 企业的资源与能力
+  \end{description}
+  大型战略咨询公司：McKinsey、ADL、BCG
+\end{frame}
+
+\begin{frame}{分析工具 (1/2)}
+  \small
+  \begin{description}
+    \item[SWOT] 内部诊断（过去）：优势、劣势；外部分析（未来）：机会、威胁
+    \item[PESTEL] 政治、经济、社会、技术、生态、法律（没有「Tutélaire」）
+    \item[波特 5(+1) 力] 供应商、客户、新进入者、替代品、行业内竞争；$+1$ 政府
+    \item[McKinsey 7S] 战略、结构（骨架）、系统（肌肉）、管理风格、技能、员工/社会面、共同价值观
+    \item[产品生命周期] 导入、成长、成熟、衰退；尽量让产品长时间停在最赚钱的成熟期
+    \item[战略能力] 资源与能力要可防御，须满足 4 个条件：创造价值、稀缺、难以模仿、被充分利用
+  \end{description}
+\end{frame}
+
+\begin{frame}{分析工具 (2/2)：四个矩阵与战略钟}
+  \small
+  \begin{description}
+    \item[Ansoff] 产品（现有/改进/新）$\times$ 市场（现有/扩大/新）：市场渗透 $\to$ 产品开发、市场开发 $\to$ 多元化
+    \item[BCG] 市场增长率 $\times$ 相对市场份额：明星、问题（dilemmes）、现金牛、瘦狗
+    \item[ADL] 行业成熟度（起步/成长/成熟/衰退）$\times$ 竞争地位（主导/强/有利/弱/边缘）
+    \item[McKinsey] 行业吸引力 $\times$ 竞争优势（atouts），各分强/中/弱
+    \item[战略钟] Faulkner \& Bowman，价格 $\times$ 感知价值：
+      S1 简化（低价低值）、S2 成本领先、S3 混合（突破）、S4 差异化、S5 高端差异化；
+      S6--S8 注定失败
+  \end{description}
+\end{frame}
+
+\begin{frame}{价值链与银行业关键成功因素}
+  \small
+  \textbf{波特价值链}：辅助活动（采购、技术、人力资源、基础设施）$+$
+  主要活动（内部物流、生产、外部物流、营销销售、服务）$\Rightarrow$ 利润（marge）。
+  目的是\textbf{获得竞争优势}。
+
+  \medskip
+  \textbf{银行业关键成功因素}（FCS）：客户关系管理、控制风险成本、控制成本收入比、
+  多元化收入来源、限制合规风险、数字化流程、收集信息的能力、与监管机构共建、
+  控制资本水平、赢得客户信任、保障网络安全、创新
+
+  \medskip
+  \textbf{FCS} 是企业必须优先掌握以超越竞争者的要素；\textbf{竞争优势}是比对手更好地掌握 FCS，
+  保持更高的「感知价值 $-$ 成本」差距，必须决定性、持久、可防御。
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题}
+  \footnotesize
+  \textbf{Quels éléments ne font pas partie des axes d'analyse PESTEL ?}
+  
+    \no{Politique} \no{Sociologique} \no{Économique} \yes{Tutélaire}
+  
+
+  \textbf{Quel élément ne fait pas partie des facteurs clés de succès bancaire ?}
+  
+    \no{La réussite de la digitalisation} \no{La coconstruction avec les régulateurs}
+    \no{La maîtrise des coûts} \no{La confiance obtenue des clients}
+    \no{La maîtrise du coût du risque} \yes{L'inertie de changement des clients}
+  
+
+  \textbf{L'analyse de la chaîne de valeur de Porter :}
+  
+    \no{Vise à étudier l'ensemble du macro-environnement}
+    \no{Met en avant l'alternative entre coûts et différenciation}
+    \no{Vise à décrire les forces en présence sur un marché}
+    \yes{Cherche à dégager un avantage concurrentiel}
+  
+
+  \textbf{Quelles logiques peut déployer une banque ?}
+  
+    \yes{Spécialisation, diversification, alliance, internationalisation, coûts, marque}
+    \no{Évitement de la réglementation}
+  
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Quels outils et solutions sont utiles pour l'analyse stratégique des banques ?}
+  \begin{itemize}
+    \item SWOT、7S
+    \item PESTEL（环境）、波特五力（竞争）
+    \item 战略能力、生命周期、成熟度
+    \item 四个矩阵：Ansoff、BCG、ADL、McKinsey
+    \item 波特价值链、关键成功因素
+    \item 战略钟
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Décrivez la chaîne de valeur appliquée aux services financiers}
+  \small
+  \textbf{辅助活动}：
+  \begin{itemize}
+    \item 银行基础设施、风险管理、技术开发、人力资源
+  \end{itemize}
+  \textbf{主要活动}：
+  \begin{enumerate}
+    \item 内部物流：\textbf{吸收资金}（collecte de fonds）
+    \item 按目标客户\textbf{设计产品和服务}
+    \item 营销与销售：选择分销方式、广告、目标客户
+    \item 产品相关服务与售后：\textbf{客户关系}
+  \end{enumerate}
+  与制造业价值链相比，「生产」环节变成了吸收资金和设计金融产品，风险管理成为辅助活动。
+\end{frame}
+
+\begin{frame}{Principales stratégies commerciales au cœur du repositionnement des banques}
+  \begin{itemize}
+    \item 低成本战略与成本合理化（low-cost, rationalisation des coûts）
+    \item 差异化战略
+    \item 国际化
+    \item 专业化
+    \item 多元化
+    \item 收购
+    \item 蓝海战略与亲和战略（Océan bleu et affinitaires）
+  \end{itemize}
+  {\footnotesize 2022--2023 真题论述题 2（3 分）}
+\end{frame}
+
+%======================================================================
+\section{J3 监管}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{监管机构一览}
+  \small
+  \begin{description}
+    \item[国际] 巴塞尔委员会：发布偿付能力\textbf{建议}（不是评级），维护全球金融体系稳定
+    \item[欧盟] 一系列协调指令，如 MIF（MiFID）强化对投资服务商的要求；欧央行 BCE 决定基准利率与流动性
+    \item[法国] ACPR（隶属法兰西银行）：许可、监督、处罚、偿付能力与流动性监控；
+      AMF：上市公司的金融交易；Minefi：经济和财政部；CCLRF、CCSF 为咨询机构
+    \item[公共金融机构] CDC（信托投资局）、BPI（公共投资银行，支持中小和创新企业）
+    \item[法典与协会] 《货币与金融法典》；EBF（欧洲）、AMAFI（金融市场）；
+      FBF（代表在法所有银行）、AFECEI（信贷与投资机构）、AFUB（保护银行用户）
+    \item[评级机构] S\&P、Moody's：发出信号；AAA $\to$ DDD，\textbf{DDD $=$ 破产}
+  \end{description}
+\end{frame}
+
+\begin{frame}{组织同质化与银行的风险}
+  \small
+  \textbf{同质化的三种形式}（isomorphisme）：强制性（coercitif，来自监管等外部压力）、
+  规范性（normatif）、模仿性（cognitif / mimétique）
+
+  \medskip
+  \textbf{银行的五类风险}：
+  \begin{enumerate}
+    \item 信用风险：对手方不还款
+    \item 流动性风险：无法履行承诺
+    \item 市场与对手方风险：失去市场操作中的潜在收益
+    \item 操作风险：内部程序、人员、系统缺陷或外部事件造成的损失
+    \item 声誉风险：例如内部欺诈引起
+  \end{enumerate}
+  \textbf{合规要求}：警觉、不干涉、职业保密、信息披露与咨询义务、数据库（CNIL、FCC、FICP）
+\end{frame}
+
+\begin{frame}{巴塞尔协议与强化稳健性的监管}
+  \small
+  \textbf{目标}：加强资本以降低偿付风险，保证流动性以免违约
+  \begin{itemize}
+    \item 1990 巴塞尔 I：信用风险须有足够资本覆盖（风险敞口的 8\%）
+    \item 2007 巴塞尔 II：纳入市场风险和操作风险
+    \item 2020 巴塞尔 III：资本要求最低 \textbf{10.5\%}（覆盖信用、操作、市场风险）
+  \end{itemize}
+  后果：银行资本对投资者吸引力下降；治理更重要
+
+  \medskip
+  \textbf{途径 1：限制业务}——法国 2013 年银行分业法、美国 2010 年 Dodd-Frank 法；
+  副作用是自营业务转向影子银行
+
+  \textbf{途径 2：强化治理}——管理层与董事、薪酬
+
+  \textbf{保护消费者}：MiFID（规范推销 démarchage）、收费上限、
+  打击金融犯罪（LCB/FT：警觉、向 Tracfin 申报、存档）
+\end{frame}
+
+\begin{frame}{监管对银行战略的影响}
+  \small
+  \begin{itemize}
+    \item \textbf{成本}：合规投入加重成本结构 $\Rightarrow$ 节约计划；BFI 天然波动大，受监管压力最重而衰退
+    \item \textbf{具体例子}：DSP2 要求银行与 FinTech 共享数据（open banking）；
+      2014 年众筹监管与 IFP 牌照；Sapin 2 法
+    \item \textbf{约束变机会}：监管数据提供商（data providers）、区块链、机器人流程自动化（RPA）
+    \item 美国放松监管，欧洲强制监管 $\Rightarrow$ 需要范式转变：
+      \textbf{把监管约束变成战略杠杆}
+    \item 变革管理、银行数字化、与苹果/谷歌等结盟、服务创新（手机支付、现金转账）
+  \end{itemize}
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题 (1/2)}
+  \small
+  \textbf{Le comité de Bâle :}
+  
+    \yes{Contribue à la stabilité du système financier mondial en émettant des recommandations}
+    \no{… en émettant des notations des établissements}
+    \no{Contribue à la stabilité du système financier français …}
+  
+
+  \textbf{Bâle III prévoit :}
+  
+    \no{10,5\% minimum des risques de crédit et de marché}
+    \yes{10,5\% minimum des risques de crédit, opérationnels et de marché}
+    \no{8\% maximum des risques de crédit, opérationnels et de marché}
+  
+
+  \textbf{La surveillance bancaire en France est assurée par :}
+  
+    \yes{L'ACPR} \no{La CDC} \no{La BPI}
+  
+
+  \textbf{Informer et défendre les usagers des banques :}
+  
+    \no{FBF} \no{AFECEI} \yes{AFUB} \no{AMAFI}
+  
+\end{frame}
+
+\begin{frame}{选择题 (2/2)}
+  \small
+  \textbf{La FBF :} \yes{Représente toutes les banques installées en France}
+
+  \textbf{Notation de faillite :} \yes{DDD}
+
+  \textbf{Risque de ne pas pouvoir faire face à ses engagements :} \yes{Risque de liquidité}
+
+  \textbf{Stress test :} \yes{Évaluation de la valeur des actifs du bilan sous conditions dégradées}
+
+  \textbf{La directive MIF vise à protéger :} \yes{Les clients investisseurs}
+
+  \textbf{Depuis 2007/2008, la criticité réglementaire est plus forte pour :} \yes{La BFI}
+\end{frame}
+
+\begin{frame}{判断题}
+  \begin{itemize}
+    \item 法兰西银行的使命是方便创新中小企业融资 — \textbf{Faux}（央行负责货币政策与金融稳定）
+    \item AMF 的使命包括方便创新中小企业融资 — \textbf{Faux}
+    \item 巴塞尔委员会建议银行持有足够资本 — \textbf{Vrai}
+    \item ACPR 维护金融稳定并保护银行客户 — \textbf{Vrai}
+    \item 强制同质化来自组织施加的压力 — \textbf{Vrai}
+    \item LCB/FT 让银行参与打击逃税与恐怖融资 — \textbf{Vrai}
+  \end{itemize}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Pourquoi et comment les banques sont-elles réglementées ?}
+  \small
+  \textbf{为什么}：
+  \begin{itemize}
+    \item 保证金融体系稳定，避免系统性危机
+    \item 保护存款人和消费者：存款安全、服务透明
+    \item 防范洗钱与恐怖融资（LCB/FT）
+    \item 保证偿付能力，降低违约风险
+    \item 管理五类银行风险
+  \end{itemize}
+  \textbf{怎么管}：
+  \begin{itemize}
+    \item 国际：巴塞尔委员会（巴塞尔 I/II/III，资本最低 10.5\%）
+    \item 欧洲：欧盟指令（MiFID、DSP2）、BCE
+    \item 法国：ACPR、法兰西银行、AMF、Minefi；广义上还有 FBF、AFECEI、AFUB、CDC、BPI
+    \item 具体规则：分业法、MiFID、治理、压力测试、DSP2、Sapin 2、合规义务
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{Quelle influence la régulation peut-elle avoir sur leur stratégie ?}
+  \begin{enumerate}
+    \item \textbf{合规适应}：大量投资以满足要求 $\Rightarrow$ 成本上升 $\Rightarrow$ 优化成本结构
+    \item \textbf{业务重新定位}：分业法、Dodd-Frank 限制自营交易 $\Rightarrow$ 盈利下降 $\Rightarrow$ 开拓新业务
+    \item \textbf{约束变机会}：data providers、区块链、RPA
+    \item \textbf{治理与组织文化}：管理层能力与薪酬
+    \item \textbf{新伙伴与新模式}：与苹果、谷歌结盟；手机支付、现金转账等服务创新
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Quels sont les différents niveaux de réglementation bancaire ?}
+  \small
+  \begin{enumerate}
+    \item \textbf{国际}：巴塞尔委员会（资本标准）；IMF、世界银行
+    \item \textbf{欧洲}：BCE（利率与流动性）、EBA（指令，如 DSP2）、欧盟议会与委员会（MiFID）
+    \item \textbf{国家}：ACPR、AMF、Minefi；《货币与金融法典》、2013 年分业法
+    \item \textbf{行业组织与评级机构}：FBF、AFECEI、EBF；S\&P、Moody's
+    \item \textbf{新兴领域}：消费者保护（MiFID）；区块链、加密货币、FinTech 的监管仍在形成
+  \end{enumerate}
+\end{frame}
+
+%======================================================================
+\section{J4 创新}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{创新的类型与银行业的创新}
+  \small
+  \textbf{创新的分类}：产品或服务、流程或技术、组织；
+  渐进式（incrémentale，改进 améliorer）vs 颠覆式（de rupture，重新发明 réinvention）
+
+  \medskip
+  \textbf{颠覆式创新}：同时彻底改变经济模式和产业结构
+
+  \textbf{Schumpeter}：经济由「创造性破坏」（destruction créatrice）支配
+
+  \medskip
+  \textbf{银行业近期创新}：区块链、RPA、高频交易、AI、新支付方式、新沟通方式、网络安全
+
+  \textbf{推动技术创新的因素}：研究、收购、open banking 与 AI、数字化、竞争、国际化、技术与财务能力
+
+  \medskip
+  \textbf{Open banking} 始于 \textbf{DSP2}（欧洲支付服务新指令）：经消费者事先同意，支付数据可以流通
+\end{frame}
+
+\begin{frame}{信息系统、FinTech 与风险成本}
+  \small
+  \textbf{银行信息系统的目标}：处理与存储内外部数据、24 小时可用、处理速度、降低单位成本、
+  数据与交易安全、优化交易/决策/沟通流程
+
+  \medskip
+  \textbf{FinTech} 给银行业带来了监管、技术、营销、组织方面的创新；
+  主要技术是区块链、AI 和机器学习
+
+  \textbf{区块链}：透明、安全、没有中央控制机构的信息存储与传输技术
+
+  \medskip
+  \textbf{风险成本}（coût du risque）$=$ 贷款准备金 / 发放的贷款；
+  控制风险成本是银行的关键成功因素；正常年份为贷款的 0--0.5\%，特别差的年份可达 1\%
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题 (1/2)}
+  \small
+  \textbf{Quels types d'innovation principaux existent ?}
+  
+    \yes{Produit ou service ; incrémentale ; procédé ou technologie ; de rupture ; dans l'organisation}
+    \no{Innovation lumineuse ; humaine ; digitale}
+  
+
+  \textbf{Innovations récentes retenues par le secteur bancaire :}
+  
+    \yes{Blockchain, RPA, trading haute fréquence, IA, nouveaux modes de paiement et de communication, cybersécurité}
+    \no{La production à la chaîne}
+  
+
+  \textbf{Qu'est-ce qui favorise l'innovation technologique ?}
+  
+    \yes{Recherche, acquisitions, open banking et IA, digitalisation, concurrence, internationalisation, capacités techniques et financières}
+    \no{Réglementation, segmentation, disruption}
+  
+
+  \textbf{Objectifs des systèmes d'information bancaires :}
+  
+    \yes{Traitement et stockage des données, disponibilité 24h/24, rapidité, baisse des coûts unitaires, sécurité, optimisation des processus}
+    \no{L'empilement de différents systèmes ; ne pas être vérifiés et évalués}
+  
+\end{frame}
+
+\begin{frame}{选择题 (2/3)}
+  \small
+  \textbf{Piliers des banques universelles :}
+  \yes{La banque de détail, la BFI, la banque de gestion d'actifs}
+
+  \textbf{Les FinTech :} \yes{Ont apporté une innovation réglementaire, technologique, marketing et organisationnelle}
+  \no{Ne sont soumises à aucune réglementation spécifique}
+
+  \textbf{Le coût du risque :}
+  \yes{Ratio provisions / crédits ; facteur clé de succès ; 0--0,5\% en année normale ; jusqu'à 1\% en année exceptionnellement mauvaise}
+  \no{C'est le goût du risque} \no{1\% en année exceptionnellement bonne}
+
+  \textbf{Chaîne de valeur de Porter :}
+  \yes{Approvisionnement, technologie, GRH, infrastructures, logistique, production, ventes, services}
+  \no{Capital, valeur}
+\end{frame}
+
+\begin{frame}{选择题 (3/3)}
+  \small
+  \textbf{Open banking :} \yes{La DSP2} \no{La MIF, la FATCA, la DDA}
+
+  \textbf{Innovation de rupture :} \yes{Changer radicalement le modèle économique et la structure industrielle}
+
+  \textbf{Destruction créatrice :} \yes{Schumpeter}
+
+  \textbf{Technologie sans organe central de contrôle :} \yes{La blockchain}
+
+  \textbf{FinTech : blockchain, IA, apprentissage automatique} — \textbf{Vrai}
+
+  \medskip
+  {\footnotesize 注：原笔记里「piliers」题的 d 项和价值链题的「Équipes」没有被划掉，按课程内容判为错误项。}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Quelles innovations impactent le secteur bancaire et sa stratégie ?}
+  \small
+  \begin{description}
+    \item[区块链] 加密货币（Bitcoin）、跨境支付（Ripple）、反欺诈（Chainalysis）、证券代币化（tZERO）、
+      去中心化借贷（MakerDAO、Compound）、合规账本（R3 Corda）、保险（Etherisc）、RegTech（Tradle）
+    \item[机器学习] 客户服务、金融服务个性化、合规、市场预测
+    \item[AI] 风险管理、欺诈检测、自动化理财建议、预测分析、流程自动化、算法交易
+    \item[RPA] 自动完成一连串不需要人工判断的任务
+    \item[高频交易] 速度、频率、交易量
+    \item[信息系统] 交易、决策、沟通流程；要做到安全、精简、后台工业化与自动化，配合分销模式演变
+    \item[Open banking] DSP2：开发新服务以产生新收入、留住客户
+    \item[数字化] 网点形态演变、专业化、加强协调
+  \end{description}
+\end{frame}
+
+%======================================================================
+\section{J5 人力资源}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{RH 的战略角色}
+  \small
+  \textbf{从成本中心到价值创造者}：把人当作\textbf{资本}而不是成本
+  \begin{itemize}
+    \item 识别对人力资本的投资；陪伴每个人充分发挥价值；留住和动员员工
+    \item 反例：外部人力占比过高（如 SG：25\% 实习生、20\% 外部岗位），风险是能力流失、数据泄露、盗版、欺诈
+  \end{itemize}
+  \textbf{人力资本}（Gary Becker）：个人身上的生产性资源存量，由教育、培训、职业经验、健康等构成；
+  提升这一存量的活动视为投资
+
+  \medskip
+  \textbf{Ulrich 的 RH 角色四象限}：纵轴「战略 / 操作」，横轴「流程 / 人」
+  \begin{itemize}
+    \item 战略 $\times$ 流程：战略伙伴；战略 $\times$ 人：变革推动者
+    \item 操作 $\times$ 流程：行政专家；操作 $\times$ 人：教练
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{能力的动态管理（GPEC）}
+  \small
+  \textbf{GPEC} $=$ Gestion Prévisionnelle de l'Emploi et des Compétences，本质是\textbf{前瞻性分析}
+
+  \textbf{能力}（compétence）$=$ 在从事某项活动时，可客观观察和评估的职业能力
+
+  \medskip
+  \textbf{前瞻分析}：人员编制的可预见变化、年龄与工龄结构、资质分布、能力分布、内外部流动
+
+  \textbf{适应能力框架}：招聘、职业流动、个人与集体绩效、培训、薪酬
+
+  \medskip
+  \textbf{四种知识形式}：
+  \begin{description}
+    \item[Savoir] 通识、专业知识、语言、概念
+    \item[Savoir-faire] 技术、经验、适应、熟练
+    \item[Savoir-être] 领导、组织、决策、控制、沟通
+    \item[Savoir-évoluer] 适应力、流动性、学习能力、潜力
+  \end{description}
+\end{frame}
+
+\begin{frame}{RH 杠杆与银行业数据}
+  \small
+  \textbf{杠杆}：薪资、培训、招聘、合同、员工投入、性别平等与多样性、资质
+  （裁员计划 plan social 不算）
+  \begin{itemize}
+    \item 2020 年银行业 35.4 万员工（占私营就业 1.8\%），3.5 万人招聘，99\% 为无固定期限合同（CDI）
+    \item 培训投入占工资总额 4.2\%（全法平均 2.8\%），人均每年 2000 欧（全行业 800 欧）
+    \item 年轻毕业生：10 个招聘中 6 个不到 30 岁，9 成以上至少本科二年级（bac+2）
+    \item 性别：招聘中女性 58\%，管理层中女性 45\%（全法 37\%）
+    \item 资质上升：\textbf{56.2\% 的员工是管理人员}（cadres），所以管理人员多于非管理人员
+  \end{itemize}
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题}
+  \footnotesize
+  \textbf{Capital humain :} \yes{Un concept de Gary Becker} \yes{L'investissement en personnel}
+  \no{Le coût du personnel} \no{Les quantités de l'effectif}
+
+  \textbf{Rôle stratégique des RH :} \yes{Gérer davantage la prospective que l'administratif}
+
+  \textbf{Gestion dynamique des compétences :} \yes{Une analyse prospective}
+
+  \textbf{La compétence :} \yes{Une capacité professionnelle observable et évaluable}
+
+  \textbf{Leviers RH :} \yes{Le salaire, la formation, le recrutement, la parité et la diversité}
+  \no{Le plan social}
+
+  \textbf{Démarche de prospective des DRH :} \yes{La GPEC} \no{Les 7S, les FCS, l'horloge stratégique}
+
+  \textbf{Plus de non-cadres que de cadres dans la banque :} \textbf{Faux}
+
+  \textbf{Formes de savoir à développer :} \yes{Savoir, savoir-faire, savoir-être}
+  \no{Savoir-vivre, savoir communiquer, savoir se valoriser}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Quelles évolutions observe-t-on dans la GRH du secteur bancaire ?}
+  \small
+  \begin{enumerate}
+    \item \textbf{能力取代岗位}：过去岗位职责固定；现在以个人能力为核心，寻找多面手
+    \item \textbf{人才多样化}：过去多为金融背景；现在需要数据科学家、开发者等技术人才
+    \item \textbf{员工体验}：过去只看个人绩效；现在重视工作环境与员工幸福感
+    \item \textbf{RH 数字化}：过去流程手工、耗时；现在自动化招聘、绩效管理
+    \item \textbf{人才发展}：过去职业路径线性；现在内部流动、持续培训、专项能力培养
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Quels sont les outils, leviers, enjeux et priorités RH ?}
+  \small
+  \textbf{工具}：GPEC、四种知识形式（能力动态管理）
+
+  \textbf{杠杆}：薪资、培训、招聘、合同、员工投入、平等与多样性、资质
+
+  \textbf{挑战}（enjeux）：个性化、适应、动员、共享、前瞻
+  $\Rightarrow$ 把 RH 决策\textbf{下放到最合适的层级}
+
+  \textbf{企业的 5 项 RH 优先事项}：
+  \begin{enumerate}
+    \item 注重真实（miser sur l'authenticité）
+    \item 重新平衡雇主与员工的契约
+    \item 投资员工幸福感
+    \item 保障团队的可雇佣性
+    \item 重新激发集体能量
+  \end{enumerate}
+\end{frame}
+
+%======================================================================
+\section{J6 营销}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{银行营销的演变与工具}
+  \small
+  \begin{itemize}
+    \item 演变：从\textbf{管理型到关系型}，从\textbf{产品到客户}
+    \item Kotler 与 Cavazza 的营销演变：产品营销 $\to$ 客户营销 $\to$ 价值营销 $\to$ 数据营销
+    \item Kotler 营销组合 \textbf{4P}：产品、价格、分销、传播
+    \item \textbf{GRC / CRM}：客户关系管理，以客户为中心的经营理念，借助信息技术
+    \item \textbf{Deming 轮}（PDCA）：计划、执行、检查、行动
+    \item \textbf{购买路径}：从需求到最终评价（不只是搜索到购买）；越接近决策阶段，顾问越重要
+    \item \textbf{多渠道}：实体与数字分销渠道的并列
+    \item \textbf{品牌战略}：品牌识别、品牌形象、品牌定位
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{满意度与忠诚度}
+  \small
+  \begin{itemize}
+    \item \textbf{满意度取决于}：期望、质量、体验、团队、时效、价格（成本是生产方的事，与客户无关）
+    \item \textbf{衡量工具}：流失率（attrition）、首次解决率（FCR）、客户费力度（CES）、
+      净推荐值（NPS）、质量评分
+    \item \textbf{留住客户}：让他们满意、给予奖励、倾听
+    \item \textbf{三个 R}：认可（reconnaissance）、奖励（récompense）、关系（relation）
+    \item \textbf{Langeard}：服务的感知质量取决于生产结构、客户期望、员工
+    \item \textbf{Heskett}：满意度与忠诚度的关系图显示，多数客户是被动的
+    \item \textbf{细分标准}：社会人口、行为、地理、事件、忠诚度（不能用种族、政治）
+  \end{itemize}
+\end{frame}
+
+\subsection{选择题与答案}
+
+\begin{frame}{选择题 (1/3)}
+  \footnotesize
+  \textbf{Le marketing bancaire a évolué d'un marketing … vers … :}
+  \yes{De management au relationnel} \yes{Du produit au client}
+  \no{Du produit au service} \no{De l'intégré vers le silo}
+
+  \textbf{Qu'est-ce que la GRC ?}
+  \yes{Gestion de la relation client ; philosophie d'affaires orientée client ; organisation technologique ; un fichier}
+
+  \textbf{Évolution du marketing selon Kotler et Cavazza :}
+  \yes{Produit, client, valeurs, datas} \no{Stratégique, des équipes}
+
+  \textbf{Marketing mix de Kotler :} \yes{Produit, prix, distribution, communication}
+
+  \textbf{Planifier, faire, vérifier, agir :} \yes{La roue de Deming}
+
+  \textbf{Outil mnémotechnique de Kotler :} \yes{Le concept des 4P}
+
+  \textbf{Parcours d'achat :} \yes{Du besoin à l'évaluation finale}
+  \no{De la recherche à l'achat (不完整)} \no{Des offres à la décision (不完整)}
+\end{frame}
+
+\begin{frame}{选择题 (2/3)}
+  \footnotesize
+  \textbf{Satisfaction du client :} \yes{Attentes, qualité, expérience, équipe, délai, prix} \no{Coût}
+
+  \textbf{Fidéliser :} \yes{Les satisfaire, les récompenser, les écouter}
+  \no{Ne pas les associer ; les laisser tranquilles}
+
+  \textbf{Outils de mesure de la satisfaction :} \yes{Attrition, FCR, CES, NPS, score qualité}
+  \no{First Attrition Net（不存在）}
+
+  \textbf{Critères de segmentation :} \yes{Sociodémographiques, comportementaux, géographiques, événementiels, fidélité}
+  \no{Ethniques, politiques}
+
+  \textbf{Multicanal :} \yes{La juxtaposition de canaux physiques et digitaux}
+
+  \textbf{Stratégie de marque :} \yes{Identité, image, positionnement de marque}
+\end{frame}
+
+\begin{frame}{选择题 (3/3)}
+  \small
+  \textbf{越接近决策阶段，顾问作用越重要} — \textbf{Vrai}
+
+  \textbf{Langeard 的入侵者：} \yes{Le prix que l'on y met}
+
+  \textbf{Les « trois R » :} \yes{Reconnaissance, récompense et relation}
+
+  \textbf{Heskett：多数客户是被动的} — \textbf{Vrai}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{Comment a évolué le marketing bancaire ?}
+  \begin{enumerate}
+    \item \textbf{从管理型到关系型}：从以产品管理为中心转向以客户为导向；
+      关系营销旨在建立、维持、发展与客户的关系，提升忠诚度和满意度
+    \item \textbf{放松监管与竞争带来的变化}：放松监管和去中介化迫使银行采用更灵活的模式，
+      满足更个性化的期望
+    \item \textbf{数字化与渠道演变}：大量互动从实体网点转向数字平台，银行要提供整合的多渠道体验
+  \end{enumerate}
+\end{frame}
+
+\begin{frame}{Quels outils et solutions sont utiles pour le marketing des banques ?}
+  \begin{description}
+    \item[GRC / CRM] 借助信息与通信技术分析、规划、控制客户互动
+    \item[数据来源与开放数据] 内部、合作方、外部数据丰富客户认知
+    \item[细分] 按人口、行为、关系标准细分，提供适配的产品
+    \item[多渠道与多模式] 结合实体网点、数字平台与其他渠道
+    \item[数字工具] 比价平台、账户聚合、联网设备，在丰富体验的同时收集数据
+  \end{description}
+\end{frame}
+
+\begin{frame}{Quelle est l'influence du marketing digital sur les banques ?}
+  \hypertarget{digital}{}
+  \begin{enumerate}
+    \item \textbf{重塑客户路径}：信息搜索、产品选择、购买决策都能在数字界面上流畅、个性化地完成
+    \item \textbf{加深客户认知}：收集并分析海量数据（Big Data），预判需求
+    \item \textbf{强化忠诚度}：社交媒体和 CRM 方便互动，支持忠诚度计划
+    \item \textbf{降本增效}：聊天机器人、在线管理系统降低运营成本，提高服务质量和可用性
+  \end{enumerate}
+  {\footnotesize 2022--2023 真题论述题 1（3 分）}
+\end{frame}
+
+%======================================================================
+\section{J7 复习}
+%======================================================================
+
+\subsection{考点}
+
+\begin{frame}{复习课，不讲新理论}
+  \begin{itemize}
+    \item 日期：2024-11-04。内容是把 J1--J6 再过一遍，并交小组书面作业
+    \item 小组项目：用全部考点给一家银行或一家金融科技公司做战略
+    \item 考核：笔试 60\%（QCM 加论述）；口头答辩 40\%，其中书面材料占答辩成绩的 30\%，口头占 70\%
+    \item 课堂上的测验题已经按讲收进上面各节的「选择题与答案」，这里不重复
+  \end{itemize}
+\end{frame}
+
+\begin{frame}{复习时按这个顺序}
+  \begin{enumerate}
+    \item J1 市场与竞争：PNB、成本收入比、五力、综合银行三支柱
+    \item J2 战略：PESTEL、关键成功因素、价值链、商业战略
+    \item J3 监管：巴塞尔、ACPR、AMF、FBF、压力测试
+    \item J4 创新：创新类型、FinTech / RegTech、开放银行
+    \item J5 人力资源：人力资本、GPEC、三个「知道」
+    \item J6 营销：4P、CRM、满意度、多渠道
+    \item 最后做后面的 2022--2023 真题
+  \end{enumerate}
+\end{frame}
+
+%======================================================================
+\section{2022--2023 真题}
+%======================================================================
+
+\subsection{选择题与答案}
+
+\begin{frame}{真题选择题 1--7}
+  \small
+  \begin{enumerate}
+    \item 成本收入比的定义：\yes{Frais généraux / PNB}
+    \item 综合银行的支柱：\yes{Banque de détail, BFI, banque de gestion d'actifs}
+    \item PNB $=$ 手续费 $+$ 利差：\textbf{Vrai}
+    \item 「量化宽松是法兰西银行购买主权债券」：\textbf{Faux}（QE 由欧央行在欧元体系层面决定）
+    \item 不属于波特五力：\yes{Réglementation}
+    \item 不属于 PESTEL：\yes{Tutélaire}
+    \item 不属于银行业关键成功因素：\yes{L'inertie de changement des clients}
+  \end{enumerate}
+  {\footnotesize 出处：1--3 J1；5 J1；6--7 J2}
+\end{frame}
+
+\begin{frame}{真题选择题 8--14}
+  \small
+  \begin{enumerate}
+    \setcounter{enumi}{7}
+    \item 巴塞尔委员会：\yes{通过发布建议维护全球金融体系稳定}
+    \item Stress test：\yes{恶化条件下评估资产负债表中资产价值}
+    \item AMF 的使命包括方便创新中小企业融资：\textbf{Faux}
+    \item 聚合平台：\yes{Cherchent à devenir le principal point d'entrée des clients}
+    \item FinTech 不受任何金融专门监管：\textbf{Faux}
+    \item 银行营销的演变（选 2 项）：\yes{De management au relationnel} \yes{Du produit au client}
+    \item ACPR 的角色：\yes{负责银行与保险机构的许可和监督}
+  \end{enumerate}
+  {\footnotesize 出处：8--10 J3；11--12 J1/J4；13 J6；14 J3}
+\end{frame}
+
+\begin{frame}{真题选择题 15--20}
+  \small
+  \begin{enumerate}
+    \setcounter{enumi}{14}
+    \item Freemium 是免费基础服务 $+$ 付费高端服务的商业策略：\textbf{Vrai}
+    \item 表示借款人破产的评级：\yes{DDD}
+    \item 波特价值链分析：\yes{Cherche à dégager un avantage concurrentiel}
+    \item 多渠道：\yes{La juxtaposition de canaux de distribution physiques et digitaux}
+    \item FBF：\yes{代表在法国的所有银行，涉及包括监管在内的重大议题}
+    \item 购买路径：\yes{Du besoin à l'évaluation finale}
+  \end{enumerate}
+  {\footnotesize 出处：15 J1；16 J3；17 J2；18、20 J6；19 J3}
+\end{frame}
+
+\subsection{论述题与答案}
+
+\begin{frame}{真题论述题（共 10 分）}
+  \begin{enumerate}
+    \item Quelle est l'influence du marketing digital sur les banques ?（3 分）
+      $\to$ 见 \hyperlink{digital}{J6 论述题}
+    \item Quelles sont les principales stratégies commerciales au cœur du repositionnement des banques ?（3 分）
+      $\to$ 见 J2 论述题
+    \item Quels ont été les impacts de la crise sanitaire sur les banques ?（4 分）
+      $\to$ 见 J1 论述题
+  \end{enumerate}
+  \medskip
+  三道题都直接出自各讲末尾的论述题题库，复习时优先背这些题。
+\end{frame}
+
+\end{document}

@@ -13,7 +13,7 @@ Classement selon les cours S01 du tableau Bachelor 3, 2025–2026.
 | FIN_0006 | Analysis and Risk Management in the Banking Sector | 银行业分析与风险管理 | [6 份](FIN_0006%20Analysis%20and%20Risk%20Management%20in%20the%20Banking%20Sector/README.md) |
 | FIN_0007 | Stock Exchanges and Financial Securities | 证券交易所与金融证券 | 暂无 / aucune |
 | FIN_0008 | Corporate and market finance | 公司与市场金融 | 暂无 / aucune |
-| FIN_0005 | Banking marketing strategy | 银行营销战略 | 因版权下架，待 Beamer 版重上架 / retiré, réédition à venir |
+| FIN_0005 | Banking marketing strategy | 银行营销战略 | [Beamer 复习讲义](FIN_0005%20Banking%20marketing%20strategy/README.md) |
 
 ## 共用课程 / Cours partagés
 

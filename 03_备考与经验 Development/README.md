@@ -8,6 +8,7 @@ Cette section rassemble les ressources transversales, qui ne relèvent d’aucun
 
 | 栏目 / Rubrique | 内容 / Contenu | 状态 / État |
 |---|---|---|
+| DELF | B2 [备考资料](DELF/%E5%A4%87%E8%80%83%E8%B5%84%E6%96%99/)（《Le DELF 100% réussite B2》、通用方法）· [真题](DELF/%E7%9C%9F%E9%A2%98/)（阅读、写作、口语）/ préparation et annales DELF B2 | 已有资料 / disponible |
 | TCF | TCF 备考资料与方法 / préparation au TCF | 待补 / à compléter |
 | 保研 | 推免流程与经验 / procédures de recommendation | 待补 |
 | 申研 | 申请硕士的经验 / candidatures en master | 待补 |

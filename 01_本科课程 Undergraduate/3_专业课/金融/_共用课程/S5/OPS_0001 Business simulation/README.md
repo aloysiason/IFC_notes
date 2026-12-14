@@ -27,4 +27,5 @@
 
 ## 经验 / Retours d’expérience
 
+- [2026Kalypso 商赛经验分享-Marseille.pdf](2026Kalypso%20商赛经验分享-Marseille.pdf) — 2026 马赛校区 Kalypso 经验分享 / Retour d’expérience Kalypso, Marseille
 - [Kalypso 商赛经验复盘.pdf](商赛情报/Kalypso%20商赛经验复盘.pdf) — 商赛经验复盘 / Retour d’expérience Kalypso

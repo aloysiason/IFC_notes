@@ -7,14 +7,16 @@
 | 学期 / Semestre | S5（2025–26 三份课表一致） |
 | 方向 / Parcours | 金融各方向共用 |
 | 授课语言 / Langue | 待补 / À compléter |
-| 考核方式 / Évaluation | 小组经营模拟；评分标准与分数占比见下 / Simulation de gestion en groupe |
-| 最近核实 / Vérifié le | 2025–26 课表 |
+| 考核方式 / Évaluation | 小组经营模拟；评分标准见下 / Simulation de gestion en groupe |
+| 最近核实 / Vérifié le | 2026-12-16 |
+| 状态 / État | `课程分数占比.docx` 因版权下架 / pondération retirée |
 
 ## 资料 / Ressources
 
+`课程分数占比.docx` 已下架，目录中不再保留。
+
 - [simulation案例内容.pdf](simulation案例内容.pdf) — 案例背景 / Cas
 - [官方评分标准.pdf](官方评分标准.pdf) — 评分标准 / Grille d’évaluation
-- [课程分数占比.docx](课程分数占比.docx) — 各部分权重 / Pondération
 
 ### 商赛情报 / Dossier Kalypso
 

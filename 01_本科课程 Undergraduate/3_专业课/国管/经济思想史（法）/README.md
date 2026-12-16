@@ -9,13 +9,13 @@
 | 方向 / Parcours | 国管 |
 | 授课语言 / Langue | 法语 |
 | 考核方式 / Évaluation | 待补 |
-| 最近核实 / Vérifié le | 课表 |
+| 最近核实 / Vérifié le | 2026-12-16 |
 
 目录按课程名称放置，不按学期拆分。
 
 ## 资料 / Ressources
 
-暂无 / Aucune ressource pour le moment
+- [经济思想史期末试题（2023–2027四学年中法对照）.pdf](经济思想史期末试题（2023–2027四学年中法对照）.pdf) — 四个学年期末试题，中法对照 / Sujets 2023–2027
 
 ## 经验 / Retours d’expérience
 

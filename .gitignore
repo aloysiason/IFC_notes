@@ -8,3 +8,6 @@ Thumbs.db
 .work/
 outputs/
 planning/
+
+# 课件幻灯片不再上传。已入库的旧 pptx 仍保留，直到单独下架。
+*.pptx

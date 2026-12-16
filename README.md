@@ -37,11 +37,17 @@ Ce fonds de ressources, destiné aux étudiants de l’Institut franco-chinois, 
 
 **愿知识自由流动，愿时间有所归属。**
 
-IFC_notes · 中法学院学习资料开源项目
+IFCplayer · 中法学院学习资料开源项目
 
 ## 版权与使用声明 / Droits d’auteur
 
-非营利性学习资料共享项目，著作权归原作者或合法权利人所有；允许个人学习、研究与非商业教育用途，**禁止任何商业使用**。完整条款、下架与重上架机制见[版权政策](04_项目治理%20Governance/版权政策.md)。
+IFC Notes 是由中国人民大学中法学院学生自主发起、独立运营的非商业化开源学习资源共享项目。
+
+项目致力于促进知识共享、降低学习信息差及推动跨届经验传承，不隶属于任何商业辅导机构或其他学生组织。
+
+我们欢迎不同组织与个人在尊重知识产权和项目独立性的基础上参与贡献与交流。
+
+著作权归原作者或合法权利人所有；允许个人学习、研究与非商业教育用途，**禁止任何商业使用**。完整条款、下架与重上架机制见[版权政策](04_项目治理%20Governance/版权政策.md)。
 
 Projet à but non lucratif ; usage personnel et éducatif autorisé, **toute utilisation commerciale est interdite**. Voir la [politique de droits d’auteur](04_项目治理%20Governance/版权政策.md).
 

@@ -26,5 +26,4 @@ Ce semestre correspond aux entrées S01 du tableau KEDGE Bachelor 3 de 2025–20
 
 ## 战略课笔记 / Notes de stratégie
 
-- [战略笔记 PDF](../../_共用课程/S5/SMT_0001%20Strategy%20and%20business%20Diagnostic/strategie.pdf)
-- [战略笔记 Word](../../_共用课程/S5/SMT_0001%20Strategy%20and%20business%20Diagnostic/strategie.docx)
+`strategie.pdf` 与 `strategie.docx` 已因版权下架，见 [SMT_0001](../../_共用课程/S5/SMT_0001%20Strategy%20and%20business%20Diagnostic/README.md)。

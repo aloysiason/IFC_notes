@@ -10,10 +10,10 @@ Ce semestre correspond aux entrées S01 du tableau KEDGE Bachelor 3 de 2025–20
 
 | 模块代码 / Code | 课表课程 / Intitulé du tableau | 资料状态 / État des ressources |
 |---|---|---|
-| OPS_0002 | SC I Supply chain : Fundamentals | 待补 / À compléter |
-| OPS_0003 | SC II Supply chain Planning and operations | 待补 / À compléter |
-| OPS_0004 | SC III Supply chain Transport and logistics services | [8 份物流专题资料 / 8 documents](OPS_0004%20SC%20III%20Transport%20and%20logistics%20services/README.md) |
-| OPS_0005 | SC IV Supply chain Digitalization et sustainability | 待补 / À compléter |
+| OPS_0002 | SC I Supply chain : Fundamentals | [12 份课件、案例与经验 / 12 documents](OPS_0002%20SC%20I%20Supply%20chain%20Fundamentals/README.md) |
+| OPS_0003 | SC II Supply chain Planning and operations | [13 份课件/TD + 前三 TD 答案照片与经验 / Cours, TD et corrigés](OPS_0003%20SC%20II%20Supply%20chain%20Planning%20and%20operations/README.md) |
+| OPS_0004 | SC III Supply chain Transport and logistics services | [18 份中法物流专题、2026 新讲义与经验 / 18 documents](OPS_0004%20SC%20III%20Transport%20and%20logistics%20services/README.md) |
+| OPS_0005 | SC IV Supply chain Digitalization et sustainability | [12 份数字化、Simio 仿真、可持续与经验 / 12 documents](OPS_0005%20SC%20IV%20Supply%20chain%20Digitalization%20et%20sustainability/README.md) |
 
 ## 共用课程 / Cours partagés
 

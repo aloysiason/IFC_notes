@@ -8,7 +8,7 @@ Ce fonds de ressources, destiné aux étudiants de l’Institut franco-chinois, 
 
 | 部分 / Partie | 内容 / Contenu |
 |---|---|
-| [01 本科课程 / Undergraduate](01_本科课程%20Undergraduate/README.md) | 公共必修（法语、数学、英语）· 公共选修 · 专业课（金融、国管、人管、法语、传播、数学） |
+| [01 本科课程 / Undergraduate](01_本科课程%20Undergraduate/README.md) | 公共必修（法语、数学、英语）· 公共选修 · 专业课（金融、国管、人管、法语、传播、数学、数科） |
 | [02 硕士课程 / Graduate](02_硕士课程%20Graduate/README.md) | 数学 M1S1、M1S2 |
 | [03 备考与经验 / Development](03_备考与经验%20Development/README.md) | TCF、保研、申研、考研、学习工具 |
 | [04 项目治理 / Governance](04_项目治理%20Governance/README.md) | 贡献指南、版权政策、运营规范、资料模板、整理记录 |

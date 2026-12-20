@@ -2,7 +2,7 @@
 
 [返回法语目录 / Retour](../README.md)
 
-S5–S6 现有资料见 [S5](S5/README.md)、[S6](S6/README.md)。S4 方向核心课与 S7–S8 方向选修课按课程名称存放。
+S5–S6 与 S7–S8（L4 / 法方 M1）现有资料见 [S5](S5/README.md)、[S6](S6/README.md)、[S7–S8（L4 / M1）](S7-S8/README.md)。S4 方向核心课与其余 S7–S8 课程按课程名称存放。
 
 ## 方向核心课 / Cours fondamentaux du parcours（10 学分）
 

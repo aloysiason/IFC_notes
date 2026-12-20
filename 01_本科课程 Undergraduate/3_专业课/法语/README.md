@@ -7,7 +7,7 @@
 Ressources de la filière Français (LF et LEA). Le français destiné aux autres filières est dans les [cours communs](../../1_%E5%85%AC%E5%85%B1%E5%BF%85%E4%BF%AE/%E6%B3%95%E8%AF%AD/README.md).
 
 - [LEA（应用外语方向 · 国际贸易）](LEA/README.md) · [S5](LEA/S5/README.md) · [S6](LEA/S6/README.md) · [学期待定](LEA/Semestre-a-confirmer/README.md)
-- [LF（法语语言学方向）](LF/README.md) · [S5](LF/S5/README.md) · [S6](LF/S6/README.md)
+- [LF（法语语言学方向）](LF/README.md) · [S5](LF/S5/README.md) · [S6](LF/S6/README.md) · [S7–S8（L4 / M1）](LF/S7-S8/README.md)
 
 ## 专业基础课 / Cours de base（74 学分）
 

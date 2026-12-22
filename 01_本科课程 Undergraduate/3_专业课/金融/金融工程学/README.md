@@ -32,6 +32,7 @@
 - [金融工程名词解释+简答.pdf](%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%E5%90%8D%E8%AF%8D%E8%A7%A3%E9%87%8A%2B%E7%AE%80%E7%AD%94.pdf)
 - [金融工程计算题.docx](%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%E8%AE%A1%E7%AE%97%E9%A2%98.docx)
 - [金融工程计算题.pdf](%E9%87%91%E8%9E%8D%E5%B7%A5%E7%A8%8B%E8%AE%A1%E7%AE%97%E9%A2%98.pdf)
+- [金工复习_26春.pdf](%E9%87%91%E5%B7%A5%E5%A4%8D%E4%B9%A0_26%E6%98%A5.pdf)
 
 ## 经验 / Retours d’expérience
 
